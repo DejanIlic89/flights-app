@@ -1,0 +1,68 @@
+.loginPage {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.loginTitle {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formField label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.formField input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.loginForm button {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #111827;
+  color: white;
+}
+
+.loginError {
+  margin-bottom: 16px;
+  color: #b91c1c;
+}
+
+.formField input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.loginForm button:hover {
+  background-color: #1f2937;
+}
+
+.loginForm button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
